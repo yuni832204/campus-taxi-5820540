@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/welcomeTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Campus Taxi"
+            android:textSize="30sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/campus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Keimyung University Seongseo campus"
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <ImageView
+            android:id="@+id/mascot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/taxi_mark"
+            android:adjustViewBounds="true"
+            android:contentDescription="Taxi and development mascot" />
+
+        <TextView
+            android:id="@+id/disclaimer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Classroom passenger app. Routes, dispatch and payments are labelled when simulated."
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/signIn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sign in"
+            android:minHeight="48dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create account"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:id="@+id/configError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

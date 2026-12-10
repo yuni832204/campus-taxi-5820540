@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/bookTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book a taxi"
+            android:textSize="26sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/pickupLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pickup"
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/pickup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:id="@+id/destinationLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Destination"
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/destination"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:id="@+id/rideSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Standard - 1 passenger"
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/chooseRide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ride options"
+            android:minHeight="48dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/preview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preview route"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:id="@+id/routeSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No route previewed yet."
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/mapCaption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Map preview"
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <org.osmdroid.views.MapView
+            android:id="@+id/map"
+            android:layout_width="match_parent"
+            android:layout_height="220dp" />
+
+        <TextView
+            android:id="@+id/mapAttribution"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Map data © OpenStreetMap contributors"
+            android:textSize="14sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/book"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Request taxi"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:id="@+id/bookingStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tripStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No active request."
+            android:textSize="16sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/cancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cancel request"
+            android:minHeight="48dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/newBooking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="New booking"
+            android:minHeight="48dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

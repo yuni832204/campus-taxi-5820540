@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/sheetTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ride options"
+        android:textSize="22sp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp" />
+
+    <RadioGroup
+        android:id="@+id/rideGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rideStandard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Standard (base 4000 won)" />
+
+        <RadioButton
+            android:id="@+id/rideLarge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Large (base 6000 won)" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/passengersLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Passengers"
+        android:textSize="16sp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp" />
+
+    <Spinner
+        android:id="@+id/passengers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/applyRide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply"
+        android:minHeight="48dp" />
+</LinearLayout>

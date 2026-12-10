@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp" android:height="140dp"
+    android:viewportWidth="280" android:viewportHeight="140">
+    <!-- Background -->
+    <path android:fillColor="#EAF5F1"
+        android:pathData="M0,0H280V140H0Z" />
+    <!-- Robot head, body and antennae -->
+    <path android:fillColor="#3DDC84"
+        android:pathData="M20,45Q20,20 45,20Q70,20 70,45Z M20,50H70V90H20Z M25,90H37V108H25Z M53,90H65V108H53Z M5,50H16V85H5Z M74,50H85V85H74Z" />
+    <path android:strokeColor="#3DDC84" android:strokeWidth="3"
+        android:pathData="M28,25L20,12 M62,25L70,12" />
+    <path android:fillColor="#12382F"
+        android:pathData="M31,31H36V36H31Z M54,31H59V36H54Z" />
+    <!-- Taxi body and windows -->
+    <path android:fillColor="#F8C942"
+        android:pathData="M100,75L119,43H218L240,75H258V110H94V80Z" />
+    <path android:fillColor="#245D65"
+        android:pathData="M128,50H161V74H114Z M169,50H211L227,74H169Z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M151,31H190V43H151Z M99,84H113V93H99Z M240,84H253V93H240Z" />
+    <path android:fillColor="#143B33"
+        android:pathData="M115,101a15,15 0,1 0,30 0a15,15 0,1 0,-30 0 M218,101a15,15 0,1 0,30 0a15,15 0,1 0,-30 0" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5"
+        android:pathData="M130,96V106 M228,101H238" />
+</vector>

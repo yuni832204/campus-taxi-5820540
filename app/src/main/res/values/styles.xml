@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CampusTaxi" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#008C95</item>
+        <item name="colorPrimaryVariant">#005E64</item>
+        <item name="colorSecondary">#E6AD19</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+</resources>
