@@ -31,6 +31,9 @@ class HistoryFragment : Fragment() {
         val tabs = b.tabs
         val info = b.info
         val list = b.historyList
+
+
+
         list.layoutManager = LinearLayoutManager(requireContext())
         val adapter = HistoryAdapter({ row -> receipt(row) }, { largeTextEnabled })
         list.adapter = adapter
