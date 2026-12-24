@@ -3,9 +3,9 @@
 Keimyung University — Project-Based Android App Development with Kotlin Capstone Project.  
 A passenger-side campus taxi booking app built with Kotlin, XML (ViewBinding), Firebase, Room, DataStore, and MapLibre.
 
-## Demo Video
+## Video
 - See the `video(demonstration)` folder for the demonstration video link and notes.
-- YouTube Demo: https://youtu.be/w5pH8pcOEw4
+- YouTube: https://youtu.be/w5pH8pcOEw4
 
 ## Setup & How to Run
 1. Clone or download the repository, then open the root folder containing `build.gradle.kts` and `settings.gradle.kts` in **Android Studio**.
