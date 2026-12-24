@@ -15,3 +15,6 @@ A passenger-side campus taxi booking app built with Kotlin, XML (ViewBinding), F
    APP_ID=your_app_id
    PROJECT_ID=your_project_id
    DATABASE_URL=https://your-database-url/
+
+##APK FILE LOCATION
+app/build/outputs/apk/debug/app-debug.apk
