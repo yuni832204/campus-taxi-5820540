@@ -21,7 +21,7 @@ https://drive.google.com/file/d/1JweyZ888Nyj-dJGlqKPB6oAEkMpx7oVP/view?usp=drive
 
 ## Test Environment
 
--Emulator / API: Android Emulator (Medium Phone, Android 17.0 / API 37.2, x86_64)
--SDK Versions: compileSdk 35, targetSdk 35, minSdk 26
--Backend: Firebase Authentication & Firebase Realtime Database (asia-southeast1)
--Package: edu.kmu.campustaxi
+1. Emulator / API: Android Emulator (Medium Phone, Android 17.0 / API 37.2, x86_64)
+2. SDK Versions: compileSdk 35, targetSdk 35, minSdk 26
+3. Backend: Firebase Authentication & Firebase Realtime Database (asia-southeast1)
+4. Package: edu.kmu.campustaxi
