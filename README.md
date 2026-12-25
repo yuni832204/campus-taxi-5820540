@@ -1,7 +1,7 @@
 
 
--Keimyung University — Project-Based Android App Development with Kotlin Capstone Project.  
--A passenger-side campus taxi booking app built with Kotlin, XML (ViewBinding), Firebase, Room, DataStore, and MapLibre.
+Keimyung University — Project-Based Android App Development with Kotlin Capstone Project.  
+A passenger-side campus taxi booking app built with Kotlin, XML (ViewBinding), Firebase, Room, DataStore, and MapLibre.
 
 ## Video
 - See the `video(demonstration)` folder for the demonstration video link and notes.
@@ -21,7 +21,7 @@ https://drive.google.com/file/d/1JweyZ888Nyj-dJGlqKPB6oAEkMpx7oVP/view?usp=drive
 
 ## Test Environment
 
-Emulator / API: Android Emulator (Medium Phone, Android 17.0 / API 37.2, x86_64)
-SDK Versions: compileSdk 35, targetSdk 35, minSdk 26
-Backend: Firebase Authentication & Firebase Realtime Database (asia-southeast1)
-Package: edu.kmu.campustaxi
+-Emulator / API: Android Emulator (Medium Phone, Android 17.0 / API 37.2, x86_64)
+-SDK Versions: compileSdk 35, targetSdk 35, minSdk 26
+-Backend: Firebase Authentication & Firebase Realtime Database (asia-southeast1)
+-Package: edu.kmu.campustaxi
