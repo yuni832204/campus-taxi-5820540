@@ -1,4 +1,4 @@
-<img width="1904" height="1076" alt="image" src="https://github.com/user-attachments/assets/df61b7b5-37e5-4319-8ea5-fb37d3543915" /># Campus Taxi (Kotlin Android Capstone Project)
+
 
 -Keimyung University — Project-Based Android App Development with Kotlin Capstone Project.  
 -A passenger-side campus taxi booking app built with Kotlin, XML (ViewBinding), Firebase, Room, DataStore, and MapLibre.
